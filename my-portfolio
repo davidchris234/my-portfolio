@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>David Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="navbar">
+  <a href="#">Home</a>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Hi, I'm David</h1>
+
+  <img src="images/profile.jpg" alt="My Picture" class="profile">
+
+  <p>Aspiring Web Developer</p>
+  
+<a href="https://wa.me/2348155305463" target="_blank" class="whatsapp">
+  Chat Me on WhatsApp
+</a>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+  <h2>About Me</h2>
+  <p>I am learning web development and building my future in tech.</p>
+</div>
+
+<!-- SKILLS -->
+<div class="section" id="skills">
+  <h2>My Skills</h2>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript (Learning)</li>
+  </ul>
+</div>
+
+<!-- PROJECTS -->
+<div class="section" id="projects">
+  <h2>My Projects</h2>
+
+  <p>Portfolio Website (this one)</p>
+
+  <p>
+    Simple Calculator -
+    <a href="calculator.html">View Project</a>
+  </p>
+
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+  <h2>Contact</h2>
+  <p>Email: gamazon462@gmail.com</p>
+</div>
+
+</body>
+</html>
+
+<a href="calculator.html">View Calculator Project</a>
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #0f172a;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: #020617;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+gap: 30px;
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: orange;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+
+button {
+    padding: 12px 25px;
+    background-color: orange;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: darkorange;
+}
+
+/* SECTIONS */
+.section {
+    padding: 20px;
+}
+
+/* SKILLS CARDS */
+.skills {
+    display: flex;
+    gap: 10px;
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+    text-align: center;
+}
+img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+  }
+}
+.profile {
+  width: 150px;
+  border-radius: 50%;
+  margin: 20px 0;
+}
+
+.navbar {
+  background-color: #020617;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.section {
+  padding: 40px 20px;
+}
+
+button {
+  padding: 12px 25px;
+  background-color: orange;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #ff8c00;
+  transform: scale(1.05);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background-color: green;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+p {
+  margin-bottom: 10px;
+}
+
+a {
+  color: orange;
+  text-decoration: none;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Calculator</title>
+</head>
+<body>
+
+<h2>Simple Calculator</h2>
+
+<input type="number" id="num1" placeholder="First number">
+<input type="number" id="num2" placeholder="Second number">
+
+<br><br>
+
+<button onclick="add()">Add</button>
+
+<p id="result"></p>
+
+<script>
+function add() {
+  let a = document.getElementById("num1").value;
+  let b = document.getElementById("num2").value;
+
+  let result = Number(a) + Number(b);
+
+  document.getElementById("result").innerText = "Result: " + result;
+}
+</script>
+
+</body>
+</html>
